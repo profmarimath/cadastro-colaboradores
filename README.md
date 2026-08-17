@@ -1,6 +1,6 @@
 # Cadastro de Colaboradores
 
-Este projeto foi desenvolvido como uma atividade do curso de Desenvolvimento de Sistemas.
+Este projeto foi desenvolvido como uma atividade do curso técnico de Desenvolvimento de Sistemas, módulo 2.
 
 O objetivo é criar um sistema simples para cadastrar novos colaboradores da empresa fictícia **Lojas Brincos e Companhia**.
 
